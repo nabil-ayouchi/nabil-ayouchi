@@ -6,9 +6,9 @@
 const developer = {
     name: "Nabil Ayouchi",
     location: "Morocco 🇲🇦",
-    specialties: ["Next.js", "TypeScript", "Firebase", "React"],
-    currentProject: "CVMaster - Professional CV Platform",
-    status: "Building amazing web experiences"
+    specialties: ["Next.js", "TypeScript", "Firebase", "React", "PHP", "Mysql", "Amazon"],
+    currentProject: "CVAPP - Professional CV Platform",
+    status: "Building amazing web & mobile experiences"
 };
 ```
 
@@ -21,7 +21,7 @@ const developer = {
 
 ## Latest Project
 
-**[CVMaster](https://github.com/nabil-ayouchi/CVAPP)** - A professional online CV platform
+**[CVAPP](https://github.com/nabil-ayouchi/CVAPP)** - A professional online CV platform
 - Multi-language support (FR/EN)
 - PDF generation & export
 - Firebase authentication
@@ -34,9 +34,9 @@ const developer = {
 
 ## Let's connect
 
-- 💼 [Portfolio](https://your-site.com) 
-- 💬 [LinkedIn](https://linkedin.com/in/nabil-ayouchi)
-- 📧 [Email](mailto:nabil@example.com)
+- 💼 [Portfolio](https://nabilayouchi.com) 
+- 💬 [LinkedIn](https://www.linkedin.com/in/nabilayouchi/)
+- 📧 [Email](mailto:contact@nabilayouchi.com)
 
 ---
 *"Code is poetry written for machines to understand and humans to admire"*

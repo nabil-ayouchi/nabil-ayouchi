@@ -1,42 +1,32 @@
-# Nabil Ayouchi 👨‍💻
+# Nabil Ayouchi
 
-> **Full-Stack Developer** specializing in modern web technologies
+Fondateur de **Boom Studio**, agence digitale à Casablanca. Dans le digital depuis 2008.
 
-```typescript
-const developer = {
-    name: "Nabil Ayouchi",
-    location: "Morocco 🇲🇦",
-    specialties: ["Next.js", "TypeScript", "Firebase", "React", "PHP", "Mysql", "Amazon"],
-    currentProject: "CVAPP - Professional CV Platform",
-    status: "Building amazing web & mobile experiences"
-};
-```
+## Ce que je fais
 
-## What I do
+- **Sites web et applications** sur mesure pour les commerces et les PME
+- **Visibilité Google** : fiche Google, référencement local, score de visibilité
+- **Maintenance WordPress** et sites e-commerce
+- **Jeux par QR code** pour animer la relation avec les clients d'un commerce
 
-- 🚀 **Frontend**: Next.js, React, TypeScript, Tailwind CSS
-- 🔥 **Backend**: Node.js, Firebase, API Development  
-- 📱 **Mobile-First**: Responsive design & Progressive Web Apps
-- 🎨 **UI/UX**: Clean interfaces and smooth user experiences
+## Technologies
 
-## Latest Project
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
 
-**[CVAPP](https://github.com/nabil-ayouchi/CVAPP)** - A professional online CV platform
-- Multi-language support (FR/EN)
-- PDF generation & export
-- Firebase authentication
-- Admin dashboard
-- Dark/light themes
+## Me contacter
 
-## GitHub Activity
-
-![Nabil's GitHub stats](https://github-readme-stats.vercel.app/api?username=nabil-ayouchi&show_icons=true&theme=minimal)
-
-## Let's connect
-
-- 💼 [Portfolio](https://nabilayouchi.com) 
-- 💬 [LinkedIn](https://www.linkedin.com/in/nabilayouchi/)
-- 📧 [Email](mailto:contact@nabilayouchi.com)
+- Site : [boomstudio.ma](https://boomstudio.ma)
+- Vérification gratuite de votre visibilité Google : [boomstudio.ma/score](https://boomstudio.ma/score)
+- LinkedIn : [Nabil Ayouchi](https://www.linkedin.com/in/nabilayouchi/)
+- Portfolio : [nabilayouchi.com](https://nabilayouchi.com)
+- E-mail : [contact@nabilayouchi.com](mailto:contact@nabilayouchi.com)
+- Casablanca, Maroc
 
 ---
-*"Code is poetry written for machines to understand and humans to admire"*
+
+*Founder of Boom Studio, a digital agency in Casablanca: websites, apps and Google visibility.*

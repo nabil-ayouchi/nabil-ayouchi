@@ -34,6 +34,7 @@ Vérifiez gratuitement la visibilité de votre commerce sur Google : **[boomstud
 - **[boomstudio.ma](https://boomstudio.ma)** : le site de l'agence, en Astro sur Cloudflare, avec pages par secteur (auto-école, crèche, soutien scolaire, salle de sport) et blog.
 - **Espace client Boom Studio** : plateforme de suivi, formulaires reliés au CRM et audit automatique de la présence Google d'un commerce.
 - **ClicJeu** : application de jeux (roue, tombola, paires) en React, TypeScript et Supabase, avec version Android.
+- **[Piesa.ma](https://piesa.ma)** : marketplace de pièces auto non mécaniques d'occasion (carrosserie, optiques, vitrage, rétroviseurs), avec sourcing assisté par IA.
 - **[CVAPP](https://github.com/nabil-ayouchi/CVAPP)** : plateforme de CV en ligne en Next.js et Firebase, avec export PDF et interface bilingue.
 
 ---
@@ -68,13 +69,6 @@ Vérifiez gratuitement la visibilité de votre commerce sur Google : **[boomstud
 - Tout se fait à distance, par écrit ou en visio
 - Un premier constat gratuit avant tout engagement
 - Un résultat que vous pouvez vérifier vous-même
-
----
-
-## Activité GitHub
-
-![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=nabil-ayouchi&show_icons=true&theme=minimal&hide_border=true)
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabil-ayouchi&layout=compact&theme=minimal&hide_border=true)
 
 ---
 
